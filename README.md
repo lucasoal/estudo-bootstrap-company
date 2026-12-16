@@ -1,3 +1,5 @@
+![](assets/banner.jpeg)
+
 <p align="center">🔗 http://lucasoal.github.io/estudo-bootstrap-company</p>
 
 ![](assets/1.png)
